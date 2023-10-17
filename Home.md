@@ -1,4 +1,4 @@
-# Welcome to the Freds Talking Historical Maps project wiki!
+# Welcome to the "Fred's Talking Historical Markers" project wiki!
 
 ## MVP Features
   ### Splash screen
