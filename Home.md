@@ -5,7 +5,7 @@
     - Only shown during startup
 
   ### Main Screen
-  - As driver of car travels along, marker data within XXX mile radius is searched
+  - As driver of car travels along, marker data within settings-designated radius is searched
   - Markers are added to a Google Map view
   - A list of (5) recently seen markers within a certain "talk" radius is kept
     - Markers in list can be tapped to open Marker Info panel
