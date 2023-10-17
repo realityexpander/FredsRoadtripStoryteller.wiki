@@ -1,5 +1,7 @@
 # Welcome to the "Fred's Talking Historical Markers" project wiki!
 
+[See Figma design](https://www.figma.com/file/5WblyDV69VVrNyjhtGGa1H/Freds-Talkling-Historical-Markers?type=design&node-id=0-1&mode=design&t=ADM3vubbxIdlhDSR-0)
+
 ## MVP Features
 
 ### Splash screen
