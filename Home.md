@@ -1,0 +1,62 @@
+Welcome to the Freds Talking Historical Maps project wiki!
+
+MVP Features
+  - Splash screen
+    - Only shown during startup
+
+  - Main Screen
+  - As driver of car travels along, marker data within XXX mile radius is searched
+  - Markers are added to a Google Map view
+  - A list of (5) recently seen markers within a certain "talk" radius is kept
+    - Markers in list can be tapped to open Marker Info panel
+    - A marker can be tapped to speak the title & short description & full description
+      - Talk button can be tapped again to stop talking
+      - Another marker can be tapped to start talking
+  - Markers can be spoken automatically
+  - Play/Pause button on map to start/stop background tracking
+  - Center on user's location button
+  - Turn map elements on/off
+     - Satellite/Map view
+     - Show markers
+     - Show heatmap (Android only for now)
+  - Marker Info panel can be shown/hidden
+
+  - Speak each encountered marker automatically based on settings
+    - Speech settings are set by system
+
+  - Marker Info Panel
+    - Title & Description
+    - Photo of marker (if any)
+
+  - Settings Panel
+    - Automatically scan for markers while in background when app starts (default to off)
+    - Settings on how to speak queued markers, one after another.
+       - Don't automatically speak
+       - Speak just title (& subtitle?)
+       - Speak title and description (paid feature)
+    - Talk radius (how far ahead to start speaking marker info)
+   
+  - Notifications
+    - Display notification to indicate background tracking on Android
+    - Notification indicates if searching or speaking the current marker
+    - Stop & turn off automatic speaking of markers from the notification
+
+1.0 Features (free)  
+  - Added features
+    - Commute mode (more than 45 minutes driving, start speaking markers automatically, if app is launched)
+    - Tap a button to open navigation app for driving directions to marker
+
+  - Unpaid limitations
+    - Retain markers for 1 week only
+    - Queue 5 marker titles without description for unpaid
+
+  - Live chat? Or just email support?
+
+Paywall features
+  - Translate title & description to another language
+  - Tap a button to open navigation app for driving directions to marker
+  - Speak entire sign?
+  - Offline use (download entire database of markers so no wifi/cel is needed)
+  - Retain unlimited markers
+  - Queue unlimited markers
+  
