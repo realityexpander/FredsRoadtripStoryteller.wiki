@@ -1,10 +1,10 @@
-Welcome to the Freds Talking Historical Maps project wiki!
+# Welcome to the Freds Talking Historical Maps project wiki!
 
-MVP Features
-  - Splash screen
+## MVP Features
+  ### Splash screen
     - Only shown during startup
 
-  - Main Screen
+  ### Main Screen
   - As driver of car travels along, marker data within XXX mile radius is searched
   - Markers are added to a Google Map view
   - A list of (5) recently seen markers within a certain "talk" radius is kept
@@ -21,14 +21,15 @@ MVP Features
      - Show heatmap (Android only for now)
   - Marker Info panel can be shown/hidden
 
+  ### Speech
   - Speak each encountered marker automatically based on settings
     - Speech settings are set by system
 
-  - Marker Info Panel
+  ### Marker Info Panel
     - Title & Description
     - Photo of marker (if any)
 
-  - Settings Panel
+  ### Settings Panel
     - Automatically scan for markers while in background when app starts (default to off)
     - Settings on how to speak queued markers, one after another.
        - Don't automatically speak
@@ -36,23 +37,24 @@ MVP Features
        - Speak title and description (paid feature)
     - Talk radius (how far ahead to start speaking marker info)
    
-  - Notifications
+  ### Notifications
     - Display notification to indicate background tracking on Android
     - Notification indicates if searching or speaking the current marker
     - Stop & turn off automatic speaking of markers from the notification
 
-1.0 Features (free)  
-  - Added features
+## 1.0 Features (free)  
+  ### Added features
     - Commute mode (more than 45 minutes driving, start speaking markers automatically, if app is launched)
     - Tap a button to open navigation app for driving directions to marker
 
-  - Unpaid limitations
+  ### Unpaid limitations
     - Retain markers for 1 week only
     - Queue 5 marker titles without description for unpaid
 
-  - Live chat? Or just email support?
+  ### Additional features
+    -  Live chat? Or just email support?
 
-Paywall features
+## Paywall features
   - Translate title & description to another language
   - Tap a button to open navigation app for driving directions to marker
   - Speak entire sign?
