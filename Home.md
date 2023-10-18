@@ -53,8 +53,8 @@
   - Tap a button to open navigation app for driving directions to marker
 
 ### Unpaid limitations
-  - Retain markers for 1 week only
-  - Queue 5 marker titles without description for unpaid
+  - Retain markers cache for 1 week only
+  - Queue 3 marker titles without description for unpaid
 
 ### Additional features
   -  Live chat? Or just email support?
