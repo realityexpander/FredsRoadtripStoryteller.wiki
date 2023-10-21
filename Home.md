@@ -27,6 +27,7 @@
   - Marker Info panel can be shown/hidden
   - New markers show up as green.
     - After a marker has been spoken it turns light-grey
+  - Size of load are is limited to 2 miles (in free version)
 
 ### Speech
   - Speak each encountered marker automatically based on settings
@@ -68,6 +69,7 @@
   - Offline use (download entire database of markers so no wifi/cel is needed)
   - Retain unlimited markers
   - Queue unlimited markers
-  
+  - Load radius is 10 miles instead of 2
+
 Original source document:
 https://docs.google.com/document/d/1fW_HEITiwwOybwgamDXJRozgRy83eUpRkkFu0CcaioY/edit
