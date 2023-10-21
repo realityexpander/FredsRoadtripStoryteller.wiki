@@ -25,6 +25,8 @@
      - Show markers
      - Show heatmap (Android only for now)
   - Marker Info panel can be shown/hidden
+  - New markers show up as green.
+    - After a marker has been spoken it turns light-grey
 
 ### Speech
   - Speak each encountered marker automatically based on settings
