@@ -70,6 +70,7 @@
   - Retain unlimited markers
   - Queue unlimited markers
   - Load radius is 10 miles instead of 2
+  - Zoom in and pan full screen images
 
 Original source document:
 https://docs.google.com/document/d/1fW_HEITiwwOybwgamDXJRozgRy83eUpRkkFu0CcaioY/edit
