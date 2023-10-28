@@ -8,6 +8,7 @@
 
 ### Splash screen
   - Only shown during startup
+  - Show "permissions" splash screen during permissions handling
 
 ### Main Screen
   - As driver of car travels along, marker data within settings-designated radius is searched
