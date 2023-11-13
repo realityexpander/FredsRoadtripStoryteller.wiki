@@ -55,21 +55,20 @@ https://github.com/users/realityexpander/projects/2/views/2?pane=issue&itemId=42
   - Stop & turn off automatic speaking of markers from the notification
 
 ## 1.0 Features (free)  
-### Added features
-  - Commute mode (more than 45 minutes driving, start speaking markers automatically, if app is launched)
-  - Tap a button to open navigation app for driving directions to marker
-
 ### Unpaid limitations
-  - Retain markers cache for 1 week only
-  - Queue 3 marker titles without description for unpaid
+  - Queue 5 marker titles without description for unpaid
+  - Speak entire sign?
 
 ### Additional features
   -  Live chat? Or just email support?
 
-## Paywall features
+## Paywall/Subscription features
+  - Seen Markers retained in user account
+  - Offline cache of wider area?
+  - Commute mode (more than 45 minutes driving, start speaking markers automatically, if app is launched)
+  - Tap a button to open navigation app for driving directions to marker
   - Translate title & description to another language
   - Tap a button to open navigation app for driving directions to marker
-  - Speak entire sign?
   - Offline use (download entire database of markers so no wifi/cel is needed)
   - Retain unlimited markers
   - Queue unlimited markers
