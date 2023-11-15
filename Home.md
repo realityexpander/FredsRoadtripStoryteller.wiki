@@ -29,9 +29,11 @@ https://github.com/users/realityexpander/projects/2/views/2?pane=issue&itemId=42
      - Show markers
      - Show heatmap (Android only for now)
   - Marker Info panel can be shown/hidden
-  - New markers show up as green.
+  - New markers show up as Red.
     - After a marker has been spoken it turns light-grey
   - Size of load are is limited to 2 miles (in free version)
+  - Long-press on marker info will launch navigation
+  - Ability to navigate from details panel and recently seen list
 
 ### Speech
   - Speak each encountered marker automatically based on settings
