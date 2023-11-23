@@ -5,7 +5,7 @@
 [See Figma design](https://www.figma.com/file/5WblyDV69VVrNyjhtGGa1H/Freds-Talkling-Historical-Markers?type=design&node-id=0-1&mode=design&t=ADM3vubbxIdlhDSR-0)
 
 Current project progress:
-https://github.com/users/realityexpander/projects/2/views/2?pane=issue&itemId=42276273
+https://github.com/users/realityexpander/projects/2
 
 ## MVP Features
 
