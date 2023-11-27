@@ -3,7 +3,7 @@ marketing blurb for an app that speaks historical markers as you drive by
 
 ## Result
 
-Introducing "TimeTraverse Guide" – Your Personal Time-Travel Companion!
+Introducing "Fred's Historical Markers" – Your Personal Time-Travel Companion!
 
 Embark on a journey through history like never before with TimeTraverse Guide, the revolutionary app that transforms your road trips into captivating historical adventures. As you drive, this app seamlessly blends the past with the present, speaking aloud fascinating details about historical markers and landmarks along your route.
 
