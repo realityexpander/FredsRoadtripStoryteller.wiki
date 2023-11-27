@@ -1,5 +1,7 @@
-## Marketing blurb
+## Prompt:
+marketing blurb for an app that speaks historical markers as you drive by
 
+## Result
 
 Introducing "TimeTraverse Guide" – Your Personal Time-Travel Companion!
 
