@@ -18,3 +18,16 @@ Embark on a journey through history like never before with TimeTraverse Guide, t
 📱 User-Friendly Interface: Effortlessly navigate through time and space with our user-friendly interface. Customizable settings allow you to tailor your historical adventure to your preferences, ensuring a personalized and enjoyable experience for every user.
 
 🌟 Unlock the Past, Drive into the Future: TimeTraverse Guide is not just an app; it's a time-traveling companion that adds a new layer of excitement to your journeys. Download the app today and unlock the secrets of the past as you drive into the future. History awaits – let the adventure begin!
+
+
+## From Fred
+
+Fred's HEARING HISTORY is an app on your mobile device that talks to you about local history while you are traveling.   It brings into focus, people and events that you might never have known about as you travel on vacation,  commute to work or run errands around town.  
+
+HEARING HISTORY acknowledges the hard work of thousands of dedicated volunteers who have documented, established and maintained the thousands of historical markers that chronicle that local history.   
+
+Fred’s HEARING HISTORY does all this with a click of a button, without any pre-planning by you. You simply start the program as you start your journey and the world of the past opens up to you.
+
+Fred’s HEARING HISTORY reads aloud the title and content of historical markers that come within a user defined parameter; think of your car moving at 65 miles per hour as a bubble that ½ mile in diameter. 
+
+ Historical markers within that moving bubble are recorded and the words inscripted on those markers are read aloud to you – safely and hands free, without any distraction!
