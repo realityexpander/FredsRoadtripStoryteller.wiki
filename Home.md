@@ -2,10 +2,13 @@
 
 ![image](https://github.com/realityexpander/GoogleMapsUsingCocoaPodsExample/assets/5157474/94bdcf83-d05d-4752-b672-dcf62be4f70c)
 
-[See Figma design](https://www.figma.com/file/5WblyDV69VVrNyjhtGGa1H/Freds-Talkling-Historical-Markers?type=design&node-id=0-1&mode=design&t=ADM3vubbxIdlhDSR-0)
-
 Current project progress:
 https://github.com/users/realityexpander/projects/2
+
+Marketing Site:
+https://realityexpander.github.io/FredsTalkingMarkersWebsite/index.html
+
+[See Figma design](https://www.figma.com/file/5WblyDV69VVrNyjhtGGa1H/Freds-Talkling-Historical-Markers?type=design&node-id=0-1&mode=design&t=ADM3vubbxIdlhDSR-0)
 
 ## MVP Features
 
