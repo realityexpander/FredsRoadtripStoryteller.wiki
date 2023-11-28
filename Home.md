@@ -42,6 +42,8 @@ https://github.com/users/realityexpander/projects/2
 ### Marker Info Panel
   - Title & Description
   - Photo of marker (if any)
+  - Navigate to Marker location using Waze or Google Navigation
+  - Locate marker on the map
 
 ### Settings Panel
   - Automatically scan for markers while in background when app starts (default to off)
