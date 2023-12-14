@@ -1,4 +1,4 @@
-# Welcome to the "Fred's Talking Historical Markers" project wiki!
+# Welcome to the "Freds Roadtrip Storyteller" project wiki!
 
 ![image](https://github.com/realityexpander/GoogleMapsUsingCocoaPodsExample/assets/5157474/94bdcf83-d05d-4752-b672-dcf62be4f70c)
 
