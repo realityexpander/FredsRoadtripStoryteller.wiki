@@ -6,7 +6,7 @@ Current project progress:
 https://github.com/users/realityexpander/projects/2
 
 Marketing Site:
-https://realityexpander.github.io/FredsTalkingMarkersWebsite/index.html
+https://realityexpander.github.io/FredsRoadtripStorytellerWebsite/index.html
 
 [See Figma design](https://www.figma.com/file/5WblyDV69VVrNyjhtGGa1H/Freds-Talkling-Historical-Markers?type=design&node-id=0-1&mode=design&t=ADM3vubbxIdlhDSR-0)
 
