@@ -8,6 +8,9 @@ https://github.com/users/realityexpander/projects/2
 Marketing Site:
 https://fredsroadtripstoryteller.com
 
+Promo video:
+https://youtu.be/DYs0Z8OW-70
+
 [See Source Figma design](https://www.figma.com/file/5WblyDV69VVrNyjhtGGa1H/Freds-Talkling-Historical-Markers?type=design&node-id=0-1&mode=design&t=ADM3vubbxIdlhDSR-0)
 
 ## MVP Features
