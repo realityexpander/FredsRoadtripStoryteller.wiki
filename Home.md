@@ -9,7 +9,8 @@ Marketing Site:
 https://fredsroadtripstoryteller.com
 
 Promo video:
-https://youtu.be/DYs0Z8OW-70
+
+[<img src="https://github.com/realityexpander/FredsRoadtripStoryteller/assets/5157474/7f5d3d6d-0391-4521-b450-0bec31b697b8" width="200">](https://youtu.be/DYs0Z8OW-70)
 
 [See Source Figma design](https://www.figma.com/file/5WblyDV69VVrNyjhtGGa1H/Freds-Talkling-Historical-Markers?type=design&node-id=0-1&mode=design&t=ADM3vubbxIdlhDSR-0)
 
