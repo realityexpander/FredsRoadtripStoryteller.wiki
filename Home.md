@@ -1,6 +1,8 @@
 # Welcome to the "Fred's Roadtrip Storyteller" project wiki!
 
-![image](https://github.com/realityexpander/GoogleMapsUsingCocoaPodsExample/assets/5157474/94bdcf83-d05d-4752-b672-dcf62be4f70c)
+[<img width="1024" alt="image" src="https://github.com/realityexpander/FredsRoadtripStoryteller/assets/5157474/3d0543bb-772a-42cc-925b-5e2743c8fc40">](https://play.google.com/store/apps/details?id=com.realityexpander.talkinghistoricalmarkers)
+
+_note: link to play store not publicly active yet_
 
 Current project progress:
 https://github.com/users/realityexpander/projects/2
