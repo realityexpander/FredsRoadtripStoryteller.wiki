@@ -6,7 +6,7 @@ Freds Roadtrip Storyteller App Opener
 # Code Walk-thrus
 
 ### KMP Proof Of Concept - Part 1 - App walk-thru (Android version)
-- https://youtu.be/DYs0Z8OW-70
+- https://www.youtube.com/watch?v=kbKcwn_DuJ8
 
 ### KMP Proof Of Concept - Part 2 - App walk-thru (iOS version)
 - https://youtu.be/4Q0Q-zMBNP8
