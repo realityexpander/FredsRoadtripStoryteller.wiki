@@ -21,7 +21,8 @@
 * Load radius is 10 miles instead of 2
 * Zoom in and pan full screen images
 * Show list of all known markers
-* Suggestions from 12/15/23
+
+#### Suggestions from 12/15/23
 
 * Dont collect any more markers
 * Dont speak markers
