@@ -50,11 +50,12 @@ Original design: [Figma design](https://www.figma.com/file/5WblyDV69VVrNyjhtGGa1
     - Speech settings are set by system
   - Choose to hear title only or title and description
 
-### Marker Info Panel
+### Marker Details Panel
   - Title & Description
   - Photo of marker (if any)
   - Navigate to Marker location using Waze or Google Navigation
   - Locate marker on the map
+  - Tap a button to open navigation app for driving directions to marker
 
 ### Settings Panel
   - Automatically scan for markers while in background when app starts (default to off)
@@ -62,7 +63,7 @@ Original design: [Figma design](https://www.figma.com/file/5WblyDV69VVrNyjhtGGa1
      - Don't automatically speak
      - Speak just title (& subtitle?)
      - Speak title and description (paid feature)
-  - Talk radius (how far ahead to start speaking marker info)
+  - Set `Seen` radius (how far ahead to start speaking marker info)
    
 ### Notifications
   - Display notification to indicate background tracking on Android
@@ -71,26 +72,27 @@ Original design: [Figma design](https://www.figma.com/file/5WblyDV69VVrNyjhtGGa1
 
 ## 1.0 Features 
 
-### Unpaid limitations - 3 day trial vs Pro
-  - _NOTE: Limitation are still being decided._
-  - Queue 5 marker titles without description for unpaid?
+### Trial Version is Unlimited
+Details
+- trial starts when outside 25 miles of initial app start location.
+- Trial notice is displayed and trial count down starts.
+- Trial lasts 3 days (72 hours)
+- Trial ends with a notice
+- Can't look at details nor speak details after trial ends
+- Will continue to collect markers, speak titles, add to recently seen list
+- Dialog will appear when attempting to view details, encouraging purchase
 
 ### Additional features
   -  Live chat? Or just email support?
 
-## Paywall/Subscription features
-  - Seen Markers retained in user account
+## Possible future Pro/Subscription features
+  - Seen Markers retained in a user account
   - Offline cache of wider area?
   - Commute mode (more than 45 minutes driving, start speaking markers automatically, if app is launched)
-  - Tap a button to open navigation app for driving directions to marker
   - Translate title & description to another language
-  - Tap a button to open navigation app for driving directions to marker
-  - Offline use (download entire database of markers so no wifi/cel is needed)
-  - Retain unlimited markers
+  - Offline use (download entire database of HMDB.org markers so no wifi/cel is needed)
   - Queue unlimited markers
-  - Load radius is 10 miles instead of 2
-  - Zoom in and pan full screen images
-  - Show list of all known markers
+  - Load radius is 20 miles instead of 2
 
 Suggestions from 12/15/23
 
