@@ -104,4 +104,4 @@ Suggestions from 12/15/23
 6) Dont allow collecting markers in background
 
 Original source document:
-https://docs.google.com/document/d/1fW_HEITiwwOybwgamDXJRozgRy83eUpRkkFu0CcaioY/edit
+https://docs.google.com/document/d/e/2PACX-1vSPwvmh--cfUkhFPDa5YxkJAsfGEUrb18qhvLx9Djx4fs23LR4tQ2j4FHnUmvip9KnoCBJhxLrwj0iq/pub
